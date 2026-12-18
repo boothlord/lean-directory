@@ -386,7 +386,7 @@ theorem Foundra.SpendQuota.entrypoint_reserve_signed_by_stored_authority (input 
     unfold loadU64 at hsecondv
     exact ((rawLoadU64_ok_iff _ _ _ _).mp hsecondv).2
   subst s14
-  -- Dispatch: initialize cannot succeed on an initialized quota.
+  -- Dispatch: setup cannot succeed on an initialized quota.
   refine ⟨signer, ?_⟩
   split at hdispatch
   · exfalso
